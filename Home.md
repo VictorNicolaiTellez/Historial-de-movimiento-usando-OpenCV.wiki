@@ -8,8 +8,22 @@
 
 ## 📚 Descripción general
 
-Este proyecto captura movimiento humano en tiempo real y lo representa mediante un **stickman animado** con historial de trayectorias.  
-Fue desarrollado como práctica de la asignatura de **Imagen Digital**, donde se trato openCV y se tenia que realizar un proyecto a partir de ello.
+Este proyecto tiene como objetivo capturar y representar en tiempo real los movimientos de una persona mediante una figura tipo stickman (muñeco de líneas) animada.
+El sistema detecta los puntos clave del cuerpo humano y los utiliza para dibujar un modelo simplificado que refleja los movimientos capturados por la cámara. Además, el stickman incluye un historial de trayectorias, permitiendo visualizar la evolución y desplazamiento del movimiento a lo largo del tiempo.
+
+Para la detección de poses humanas se utilizó MediaPipe, una herramienta de Google especializada en el seguimiento de puntos corporales. Sin embargo, el resto del procesamiento —incluyendo la reconstrucción visual, el seguimiento de trayectorias, la animación y la grabación de resultados— se implementó completamente en OpenCV, lo que permite un control total sobre la visualización y la manipulación de los datos.
+
+El proyecto fue desarrollado como práctica de la asignatura Imagen Digital, en la que se trabajó con procesamiento de imágenes, visión por computadora y análisis de movimiento. La actividad consistía en aplicar los conocimientos de OpenCV en un proyecto práctico, donde se pudieran demostrar las capacidades de detección, seguimiento y representación visual en tiempo real.
+
+El resultado es una aplicación capaz de:
+
+* Detectar la postura de una persona en tiempo real mediante la cámara.
+
+* Dibujar un stickman articulado que imita sus movimientos.
+
+* Mantener un historial visual de las trayectorias de las extremidades.
+
+* Permitir la grabación y análisis de los movimientos registrados.
 
 <p align="center">
   <img src="https://github.com/tu_usuario/tu_repo/wiki/assets/demo.gif" width="500">
