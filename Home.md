@@ -9,7 +9,7 @@
 ## 📚 Descripción general
 
 Este proyecto captura movimiento humano en tiempo real y lo representa mediante un **stickman animado** con historial de trayectorias.  
-Fue desarrollado como práctica de **procesamiento de imágenes y video con OpenCV**.
+Fue desarrollado como práctica de la asignatura de **Imagen Digital**, donde se trato openCV y se tenia que realizar un proyecto a partir de ello.
 
 <p align="center">
   <img src="https://github.com/tu_usuario/tu_repo/wiki/assets/demo.gif" width="500">
