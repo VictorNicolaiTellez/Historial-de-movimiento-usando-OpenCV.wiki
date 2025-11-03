@@ -46,7 +46,7 @@ El resultado es una aplicación capaz de:
 - [📖 Contexto del Proyecto](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/1.%E2%80%90Contexto-del-Proyecto)
 - [🧩 Evolución de la Idea](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/2.%E2%80%90Evoluci%C3%B3n-de-la-Idea)
 - [⚙️ Funcionamiento Técnico](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/3.%E2%80%90Funcionamiento-T%C3%A9cnico)
-- [[🧠 Aprendizajes y Conclusiones]](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/4.%E2%80%90Aprendizajes-y-Conclusiones)
-- [Autor y Créditos](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/5.%E2%80%90Autor-y-Cr%C3%A9ditos)
+- [🧠 Aprendizajes y Conclusiones]](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/4.%E2%80%90Aprendizajes-y-Conclusiones)
+- [🧍 Autor y Créditos](https://github.com/VictorNicolaiTellez/Historial-de-movimiento-usando-OpenCV/wiki/5.%E2%80%90Autor-y-Cr%C3%A9ditos)
 
 
