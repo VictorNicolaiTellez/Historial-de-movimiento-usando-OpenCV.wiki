@@ -43,7 +43,7 @@ El resultado es una aplicación capaz de:
 ---
 
 ## 🔗 Navegación
-- [📖 Contexto del Proyecto](./Contexto-del-Proyecto)
+- [📖 Contexto del Proyecto](./1-Contexto-del-Proyecto)
 - [🧩 Evolución de la Idea](./Evolución-de-la-Idea)
 - [⚙️ Funcionamiento Técnico](./Funcionamiento-Técnico)
 - [🎥 Demostraciones](./Demostraciones)
