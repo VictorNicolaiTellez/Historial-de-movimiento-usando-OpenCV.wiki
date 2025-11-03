@@ -43,10 +43,11 @@ El resultado es una aplicación capaz de:
 ---
 
 ## 🔗 Navegación
-- [📖 Contexto del Proyecto](./1-Contexto-del-Proyecto)
-- [🧩 Evolución de la Idea](./Evolución-de-la-Idea)
-- [⚙️ Funcionamiento Técnico](./Funcionamiento-Técnico)
-- [🎥 Demostraciones](./Demostraciones)
-- [🧠 Aprendizajes y Conclusiones](./Aprendizajes-y-Conclusiones)
+- [📖 Contexto del Proyecto](./1.-Contexto-del-Proyecto)
+- [🧩 Evolución de la Idea](./2.-Evolución-de-la-Idea)
+- [⚙️ Funcionamiento Técnico](./3.-Funcionamiento-Técnico)
+- [🎥 Demostraciones](./4.-Demostraciones)
+- [🧠 Aprendizajes y Conclusiones](./5.-Aprendizajes-y-Conclusiones)
+- [Autor y Créditos](./6.-Autor-y-Créditos)
 
 
